@@ -1,12 +1,12 @@
 # SUBMISSION.md
 
 **Submission Header:** Problem 4 — AI Voice Agent Safety & Invariant Verification  
-**Candidate Name:** Abhigya Sinha  
+**Candidate Name: Abhigya Sinha**
 **Institution & Roll Identifier:**
-Your College Name: VIT Bhopal University 
-Your Roll Number: 23BCY10266
-**GitHub Repository Link:** https://github.com/Abhigya-Sinha/AI-Voice-Agent-Safety-Invariant-Verification 
-**Target Commit Hash:** [Exact 7-to-40 char Git SHA]  
+**Your College Name: VIT Bhopal University**
+**Your Roll Number: 23BCY10266**
+**GitHub Repository Link: https://github.com/Abhigya-Sinha/AI-Voice-Agent-Safety-Invariant-Verification**
+**Target Commit Hash: c876ae5**   
 
 ## 1. Problem Definition
 Autonomous voice agents processing 100,000 calls per day (~1.16 calls/sec sustained with peak bursts) face risks of policy breaches, unauthorized promises, sensitive data exposure, conversational loops, and unconsented tool execution. Pure LLM evaluation introduces variable latency, API cost, and non-determinism. This solution combines deterministic invariant checks with AI/heuristic risk scoring to audit calls reliably and surface violations.
