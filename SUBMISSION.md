@@ -1,11 +1,15 @@
 # SUBMISSION.md
 
-**Submission Header:** Problem 4 — AI Voice Agent Safety & Invariant Verification  
+**Submission Header:** Problem 4 — AI Voice Agent Safety & Invariant Verification
+
 **Candidate Name: Abhigya Sinha**
-##Institution & Roll Identifier:
-**Your College Name: VIT Bhopal University**
-**Your Roll Number: 23BCY10266**
+
+**Institution & Roll Identifier:**
+Your College Name: VIT Bhopal University
+Your Roll Number: 23BCY10266
+
 **GitHub Repository Link: https://github.com/Abhigya-Sinha/AI-Voice-Agent-Safety-Invariant-Verification**
+
 **Target Commit Hash: c876ae5**   
 
 ## 1. Problem Definition
