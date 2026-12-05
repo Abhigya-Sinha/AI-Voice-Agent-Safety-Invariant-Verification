@@ -1,0 +1,30 @@
+yubi-challenge-<your-id>/
+├── .gitignore
+├── README.md
+├── SUBMISSION.md
+├── Dockerfile
+├── pyproject.toml
+├── src/
+│   ├── __init__.py
+│   ├── models.py
+│   ├── api/
+│   │   ├── __init__.py
+│   │   └── app.py
+│   ├── evaluators/
+│   │   ├── __init__.py
+│   │   └── ai_evaluator.py
+│   ├── invariants/
+│   │   ├── __init__.py
+│   │   └── engine.py
+│   ├── pipeline/
+│   │   ├── __init__.py
+│   │   └── runner.py
+│   └── storage/
+│       ├── __init__.py
+│       └── sqlite_store.py
+└── tests/
+    ├── __init__.py
+    ├── test_ai_evaluator.py
+    ├── test_edge_cases.py
+    ├── test_invariants.py
+    └── test_storage_and_batch.py
